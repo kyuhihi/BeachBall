@@ -66,7 +66,7 @@ Material:
     - _ZTest: 4
     - _ZWrite: 0
     - _ZWriteControl: 0
-    - _foam_distance: 1
+    - _foam_distance: 0.73
     - _foam_scale: 1
     - _foam_speed: 1
     - _normal_speed: 0.1
